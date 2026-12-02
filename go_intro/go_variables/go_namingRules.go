@@ -14,3 +14,25 @@ There is no limit on the length of the variable name
 A variable name cannot contain spaces
 The variable name cannot be any Go keywords
 */
+
+func main(){
+	//GO lang mostly uses naming rules like 
+	
+	//Camel Case:
+	var myVariableName = "Jhon";
+
+	//Pascal Case: 
+	var employeeFullName = "Jhon Doe";
+
+
+	//Snake Case: 
+	var user_logged_status = true;
+
+	var variable_1 = fmt.Sprintf("Value of myVariableName: %s",myVariableName);
+	var variable_2 = fmt.Sprintf("Value of employeeFullName: %s",employeeFullName);
+	var variable_3 = fmt.Sprintf("Value of user_logged_status: %t",user_logged_status);
+
+	fmt.Println(variable_1);
+	fmt.Println(variable_2);
+	fmt.Println(variable_3);
+}
