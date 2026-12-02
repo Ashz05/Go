@@ -14,17 +14,20 @@ There are two types of constants:
 * Typed constants
 * Untyped constants
 
-## Typed Constants
+## Typed Constants & Untyped Constatns 
 
 Typed constants are declared with a defined type:
+untyped constants are declared without a defined type: 
 
 ### Example
 
 ```Go
 package main
 import "fmt"  
-const A int = 1 
+const A int = 1 //typed constants 
+const B = 1 //untuped constatns 
 func main() {
-	fmt.Println(A)
+	fmt.Println(A);
+  	fmt.Println(B);
 }
 ```
