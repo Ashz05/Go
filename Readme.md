@@ -1,4 +1,3 @@
-
 ## Go Compared to Python and C++
 
 | Go                                                  | Python                            | C++                                        |
@@ -42,8 +41,6 @@ An IDE (Integrated Development Environment) is used to edit AND compile the code
 Popular IDE's include Visual Studio Code (VS Code), Vim, Eclipse, and Notepad. These are all free, and they can be used to both edit and debug Go code.
 
 **Note:** Web-based IDE's can work as well, but functionality is limited.
-
-We will use **VS Code** in our tutorial, which we believe is a good place to start.
 
 You can find the latest version of VS Code at [https://code.visualstudio.com/](https://code.visualstudio.com/).
 
